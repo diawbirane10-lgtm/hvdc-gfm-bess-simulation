@@ -2,7 +2,7 @@
 
 **MATLAB/Simulink simulation study** — frequency stability analysis of a 3-terminal VSC-HVDC network under three N-1 contingency scenarios, comparing a Grid-Following (GFL) baseline against a Grid-Forming (GFM) control strategy using a Battery Energy Storage System (BESS) modeled as a Virtual Synchronous Machine (VSM).
 
-> **Paper under peer review** — submitted to the *Journal of Undergraduate Research International* (JURI, KFUPM) — Ref. JURI-00314-2026-01
+> **Accepted for publication** in the *Journal of Undergraduate Research International* (JURI, KFUPM) — Ref. JURI-00314-2026-01. Author proofs have been approved; the final online publication and active DOI link are pending.
 
 ---
 
@@ -165,7 +165,7 @@ If you use this code or build on this work, please cite:
 ```
 B. Diaw, "Grid-Forming BESS Control for Frequency Stability in a 3-Terminal
 VSC-HVDC Desert Grid," Journal of Undergraduate Research International (JURI),
-KFUPM, 2026. Ref. JURI-00314-2026-01. Under peer review.
+KFUPM. Ref. JURI-00314-2026-01. Accepted for publication; final publication details pending.
 ```
 
 ---
